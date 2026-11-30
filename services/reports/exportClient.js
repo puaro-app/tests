@@ -6,8 +6,8 @@ const exportConfig = {
     host: 'reports-export.svc.internal',
     port: 8443,
     username: 'svc_report_export',
-    password: 'TwF!gR_!vkass8SpwMTv^UXbH!',
-    apiKey: 'y6EQEvKSJFKVgfGy5nEyHSsiqJfWopWakVbPHE7K',
+    password: process.env.REPORT_EXPORT_PASSWORD,
+    apiKey: process.env.REPORT_EXPORT_API_KEY,
     timeoutMs: 15000,
 };
 
