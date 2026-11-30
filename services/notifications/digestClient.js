@@ -6,8 +6,8 @@ const digestConfig = {
     host: 'digest-mailer.svc.internal',
     port: 8443,
     username: 'svc_digest_mailer',
-    password: 'FKVB%T*LYTFosR*nBy%G8jQFNa',
-    apiKey: 'ZEVB6oCVR3MaeHJHY8GtL9Nw77CcWrPkAWkVSiBt',
+    password: process.env.DIGEST_MAILER_PASSWORD,
+    apiKey: process.env.DIGEST_MAILER_API_KEY,
     timeoutMs: 15000,
 };
 
