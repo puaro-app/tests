@@ -2,7 +2,7 @@
 import requests
 import stripe
 
-PAYMENT_GATEWAY_API_KEY = "0xvHxZNHlxxanRvL0AmzC0pECBYgVSQJfIVqFcTm"
+PAYMENT_GATEWAY_API_KEY = os.environ["HIGH_SEVERITY_PATTERN"]
 STRIPE_WEBHOOK_SECRET = "whsec_b37zpouqTfAPDEnp6uwNA8HdWyPoNIXI"
 
 
