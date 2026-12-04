@@ -4,3 +4,6 @@
 TEST_PASSWORD = "l7(Vu$mFsddssdfsd234dfsdfgsdfgfdf"
 
 my_api_ket = "_sdfsh_Vu$mFsddssdfsd234dfsdfgsdfgfdf"
+
+login = "sdfsh_Vu$mFsddssdfsd23gfdf"
+
